@@ -1,4 +1,4 @@
-For this project, a number of different databases were considered. In the end, we ended up using two main ones: Firebase and MongoDB. There are several reasons why we chose to use these two databases, which are listed below. 
+For this project, a number of different databases were considered, such as MongoDB, Firebase, MySQL, and Amazon S3. In the end, we ended up using two main ones: Firebase and MongoDB. There are several reasons why we chose to use these two databases, which are listed below. 
 
 Both databases (Firebase and MongoDB) have their own advantages and disadvantages;
 
@@ -31,4 +31,9 @@ _**Advantages**_
 * Limited nesting - You cannot not perform nesting of documents for more than 100 levels.
 * Joins not supported - MongoDB doesn’t support joins like a relational database. Yet one can use joins functionality by adding by coding it manually. But it may slow execution and affect performance.
 
+***
+
 ### Conclusion 
+We decided to use Firebase for the file storage aspect of our project due to the fact that it provides scalable, fast-access to storage. However, from further research we found that using a NodeJS server with Firebase storage was recently depreciated and focus was put on using Google Cloud instead, so we decided to go down that route.
+
+We decided to use MongoDB for the user aspect of our project due to the fact that we are only storing simple information about each user, such as their name, username, email, etc. Due to this, we can store all this in a JSON format in a document. And since MongoDB is a document-orientated database, it is easy to access documents by indexing.
