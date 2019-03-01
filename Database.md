@@ -1,6 +1,6 @@
 For this project, a number of different databases were considered, such as MongoDB, Firebase, MySQL, and Amazon S3. In the end, we ended up using two main ones: Firebase and MongoDB. There are several reasons why we chose to use these two databases, which are listed below. 
 
-Both databases (Firebase and MongoDB) have their own advantages and disadvantages;
+Both databases (Firebase and MongoDB) have their own advantages and disadvantages:
 
 ### Firebase
 _**Advantages**_
