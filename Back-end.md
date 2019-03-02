@@ -1,0 +1,4 @@
+From various forms of research, we decided to use a Node.js server to handle our back end as we have experience in using it and wanted to learn more. It also creates a client/server relationship to for security and allows us to easily update just the server down the line rather than the whole application. There are several other reasons why we chose to use Node.js, which are listed below.
+
+## Node.js
+Node.js is an open-source, cross-platform JavaScript run-time environment that executes JavaScript code outside of a browser. It allows the developer to easily build fast and scalable network applications. 
