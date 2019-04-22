@@ -81,4 +81,4 @@ Firebase Hosting is a static and dynamic web hosting service. It supports hostin
 ***
 
 ## Ionic Plugins
-Please visit
+Please visit Ionic Plugins to view the various [Ionic Plugins](https://github.com/MatthewSloyan/IT-Professional-Skills-Group-Project/wiki/Ionic-Plugins) used throughout the project.
