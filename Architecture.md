@@ -1,2 +1,13 @@
-## Computer architecture
-Computer architecture is a specification detailing how a set of software and hardware technology standards interact to form a computer system or platform. In short, computer architecture refers to how a computer system is designed and what technologies it is compatible with.
+## Software architecture
+Software architecture refers to the high level structures of a software system and the discipline of creating such structures and systems. Each structure comprises software elements, relations among them, and properties of both elements and relations.
+
+## System Design
+This application was designed and developed to allow multiple users to utilize the application at once, create, edit, and save notes, and to allow users to enter user-made groups. This page discusses how each design element works and how it was implemented:
+
+### Users
+The application allows for multiple users to use the application at once. This is primarily done through the use of Firebase. 
+
+### Notes
+The application also allows users to create, edit, and save notes. Created notes will be saved to a database. Users can click on a note to view it, and edit it if they so desire.
+
+### Groups
