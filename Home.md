@@ -11,5 +11,4 @@ This wiki contains additional development information and links to how this appl
 * Check out the [recommendations for future development](https://github.com/MatthewSloyan/IT-Professional-Skills-Group-Project/wiki/Recommendations-for-Future-Development) in regards to any similar applications.
 * Take a look at any [systems requirement](https://github.com/MatthewSloyan/IT-Professional-Skills-Group-Project/wiki/Systems-Requirements) for the application.
 * Check out the [technology used](https://github.com/MatthewSloyan/IT-Professional-Skills-Group-Project/wiki/Technology-Used) in relation to the project.
-* Review any [testing](https://github.com/MatthewSloyan/IT-Professional-Skills-Group-Project/wiki/Testing) done in relation to the application.
 * Finally, take a look at our [conclusions](https://github.com/MatthewSloyan/IT-Professional-Skills-Group-Project/wiki/Conclusions) based on working on this project.
