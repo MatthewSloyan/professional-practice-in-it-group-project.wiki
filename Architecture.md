@@ -11,3 +11,4 @@ The application allows for multiple users to use the application at once. This i
 The application also allows users to create, edit, and save notes. Created notes will be saved to a database. Users can click on a note to view it, and edit it if they so desire.
 
 ### Groups
+The application also allows users to create, save, and join groups. Users can join one group or several groups. Users can view who's in a specific group.
